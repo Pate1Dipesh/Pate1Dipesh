@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Enterprise endpoint management & security automation using Microsoft Intune, Autopilot, and Zscaler across hybrid cloud environments.<br>👯 I’m looking to collaborate on IT infrastructure projects, Microsoft 365 / Intune automation, Zero Trust security implementations, and open-source IT admin tooling.<br>🌱 I’m currently learning Azure Administrator (AZ-104), advanced PowerShell scripting, cloud-native IT infrastructure design, and DevOps.<br>💬 Ask me about Microsoft 365, Intune MDM/MAM, Entra ID, endpoint security, device lifecycle management, ServiceNow, or breaking into IT in Canada.<br>⚡ Fun fact that I've provisioned and managed devices for everyone from corporate employees to 300+ school kids — and the kids were harder to troubleshoot 😄.
+🔭 I’m currently working on Enterprise endpoint management & security automation using Microsoft Intune, Autopilot, and Zscaler across hybrid cloud environments.<br>👯 I’m looking to collaborate on IT infrastructure projects, Microsoft 365 / Intune automation, Zero Trust security implementations, and open-source IT admin tooling.<br>🌱 I’m currently learning Azure Administrator (AZ-104), advanced PowerShell scripting, cloud-native IT infrastructure design, and DevOps.<br>💬 Ask me about Microsoft 365, Intune MDM/MAM, Entra ID, endpoint security, device lifecycle management, ServiceNow, or breaking into IT in Canada.<br>⚡ Fun fact: I've provisioned and managed devices for everyone from corporate employees to 300+ school kids — and the kids were harder to troubleshoot 😄.
 
 
 ## 🌐 Socials:
@@ -15,7 +15,7 @@
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Pate1Dipesh&theme=dark&no-frame=false&no-bg=true&margin-w=4)
 
-### ✍️ Random Dev Quote
+### ✍️ Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
